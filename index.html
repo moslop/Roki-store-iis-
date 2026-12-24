@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ZULU</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><h1>ZULU</h1><p>قيمة المخزون <strong id="total"></strong></p></header>
+<p id="msg" role="status"></p>
+<main>
+<section id="p1">
+  <form id="addProduct"><h2>منتج جديد</h2>
+    <label>الاسم<input name="name" required></label>
+    <label>سعر البيع (دج)<input name="price" inputmode="decimal" required></label>
+    <button>حفظ المنتج</button></form>
+  <ul id="products"></ul>
+</section>
+<section id="p2" hidden>
+  <form id="addPurchase"><h2>شراء جديد</h2>
+    <label>المنتج<select name="pid" id="pid"></select></label>
+    <label>الكمية<input name="qty" type="number" min="1" step="1" required></label>
+    <label>سعر شراء الوحدة (دج)<input name="cost" inputmode="decimal" required></label>
+    <button>حفظ الشراء</button></form>
+  <ul id="batches"></ul>
+</section>
+</main>
+<nav><button data-page="p1" aria-current="page">المنتجات</button><button data-page="p2">المشتريات</button></nav>
+<script type="module" src="js/app.js"></script>
+</body></html>
